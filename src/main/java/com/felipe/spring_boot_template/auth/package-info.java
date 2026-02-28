@@ -13,11 +13,13 @@
  * <ul>
  * <li>{@code users::api} – contrato público para consultar usuarios.</li>
  * <li>{@code shared} – tipos y abstracciones comunes de la plataforma.</li>
+ * <li>{@code shared::api} – named interface pública de shared (BaseResponse,
+ * etc.).</li>
  * <li>{@code exception} – jerarquía de excepciones de negocio.</li>
  * </ul>
  * </p>
  */
-@ApplicationModule(allowedDependencies = { "users::api", "shared", "exception" })
+@ApplicationModule(allowedDependencies = { "users::api", "shared", "shared::api", "exception" })
 package com.felipe.spring_boot_template.auth;
 
 import org.springframework.modulith.ApplicationModule;
